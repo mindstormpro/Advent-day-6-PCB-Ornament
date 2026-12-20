@@ -1,7 +1,10 @@
+
 # Advent-day-6-PCB-Ornament
 MY advent day 6 submission is a christmas tree ornament with a 555 timer and an 8-bit binary counter.
 The 555 timer parts were made following the advent guide for today, but the 8-bit counter stuff was designed by me.  
 It also works! (probably)
+
+<img width="1724" height="1050" alt="pcb" src="https://github.com/user-attachments/assets/66751fd0-ae9a-4207-ac7c-927f2b1447fe" />
 
 ## Bill Of Materials
  - [9x LEDs](https://www.digikey.com/en/products/detail/w%C3%BCrth-elektronik/151051RS11000/4490012) at `$0.16` each, for a total of `$1.44` 
