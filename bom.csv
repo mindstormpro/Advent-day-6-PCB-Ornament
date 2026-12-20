@@ -1,0 +1,11 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+50K1,Potentiometer_Vishay_T93YA_Vertical,1,R_Potentiometer,C7324488
+C1,C_Radial_D5.0mm_H5.0mm_P2.00mm,1,1uF,C1017281
+C2,CP_Radial_D7.5mm_P2.50mm,1,0.01uf,C3697438
+"D1, D2, D3, D4, D5, D6, D7, D8, D9",LED_D3.0mm,9,LED,C5199466
+J1,PinHeader_1x02_P2.54mm_Vertical,1,Conn_01x02_Pin,C3338333
+"R1, R2",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,2,1K,C2441284
+"R10, R11, R3, R4, R5, R6, R7, R8, R9",R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal,9,470,C26870
+SW1,Push_PTH_12x12mm,1,PTH_12x12mm_h8.0mm,C93157
+U1,N14,1,SN74HC393N,C5329
+U2,DIP-8_W7.62mm,1,NE555P,C46749
