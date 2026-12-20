@@ -3171,10 +3171,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "20f8b2ec-0423-438a-8e2f-a2d40e024885")
 		(property "Reference" "C1"
-			(at 140.97 26.67 90)
+			(at 138.684 32.766 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3183,8 +3182,8 @@
 				)
 			)
 		)
-		(property "Value" "C"
-			(at 140.97 29.21 90)
+		(property "Value" "1uF"
+			(at 140.716 30.734 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4282,7 +4281,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10K"
+		(property "Value" "1K"
 			(at 120.65 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
