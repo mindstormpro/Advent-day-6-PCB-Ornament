@@ -1,7 +1,8 @@
 # Advent-day-6-PCB-Ornament
 MY advent day 6 submission is a christmas tree ornament with a 555 timer and an 8-bit binary counter.
 The 555 timer parts were made following the advent guide for today, but the 8-bit counter stuff was designed by me.  
-It also works! (probably)
+It also works! (probably)  
+Pressing the button resets the counter, and the potentiometer changes the speed of the 555 timer and by extension the rate of the counter.
 
 <img width="1023" height="926" alt="Screenshot 2026-12-20 115639" src="https://github.com/user-attachments/assets/5dec795f-d212-4b64-a7a5-42a9b69ef580" />
 <img width="435" height="821" alt="Screenshot 2026-12-20 115659" src="https://github.com/user-attachments/assets/f15f60aa-3234-4f3d-a8a4-32fd844e7da6" />
