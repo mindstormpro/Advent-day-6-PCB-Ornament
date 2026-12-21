@@ -19,3 +19,6 @@ Pressing the button resets the counter, and the potentiometer changes the speed 
   - [1x NE555P Timer](https://www.digikey.com/en/products/detail/texas-instruments/NE555P/277057) at `$0.74` each for a total of `$0.74`
   - [1x SPST Tatctile Button](https://www.digikey.com/en/products/detail/aratas-formerly-omron-components/B3F-1000/33150) at `$0.35` each for a total of `$0.35`
   - [1x 2-pin header (2.54mm pitch)](https://www.digikey.com/en/products/detail/amphenol-cs-fci/67997-402HLF/4273176) at `$0.16` each for a total of `$0.16`
+Total: `$8.37`
+Quote for PCB on jlc: `$2.00`
+Full total: `$11.37` + tax
